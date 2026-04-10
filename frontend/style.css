@@ -1,0 +1,299 @@
+/* ================= GLOBAL ================= */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #f5f7fa;
+  color: #333;
+}
+
+/* ================= HEADER ================= */
+.header {
+  text-align: center;
+  padding: 20px;
+  background: white;
+  border-bottom: 2px solid #eee;
+}
+
+.header h2 {
+  margin: 0;
+  color: #d60000;
+}
+
+.header p {
+  margin: 5px 0 0;
+  color: #666;
+}
+
+/* ================= TABS ================= */
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin: 20px;
+}
+
+.tabs button {
+  margin: 5px;
+  padding: 10px 20px;
+  border: none;
+  background: #eee;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.tabs button:hover {
+  background: #d60000;
+  color: white;
+}
+
+/* ================= TAB ================= */
+.tab {
+  display: none;
+}
+
+.tab.active {
+  display: block;
+}
+
+/* ================= HERO ================= */
+.hero {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.hero h1 {
+  margin-bottom: 10px;
+  font-size: 32px;
+}
+
+/* ================= SEARCH BOX ================= */
+.search-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+/* INPUT */
+.search-box input {
+  padding: 12px;
+  width: 300px;
+  border-radius: 10px;
+  border: 1px solid #ddd;
+  outline: none;
+  transition: 0.3s;
+}
+
+.search-box input:focus {
+  border-color: #d60000;
+  box-shadow: 0 0 5px rgba(214, 0, 0, 0.2);
+}
+
+/* ================= BUTTON ================= */
+.btn-primary {
+  padding: 12px 18px;
+  background: #d60000;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-primary:hover {
+  background: #a80000;
+}
+
+.btn-secondary {
+  padding: 12px 18px;
+  background: #eee;
+  color: #333;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-secondary:hover {
+  background: #ccc;
+}
+
+/* ================= RESULT ================= */
+.result {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 20px;
+}
+
+/* ================= CARD ================= */
+.card {
+  border: 1px solid #eee;
+  background: white;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 12px;
+  width: 250px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card h3 {
+  margin: 0 0 10px;
+}
+
+.card p {
+  margin: 5px 0;
+}
+
+/* ================= HISTORY ================= */
+.history-section {
+  text-align: center;
+}
+
+.history-card {
+  border: 1px solid #eee;
+  background: white;
+  padding: 15px;
+  margin: 15px auto;
+  width: 320px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.history-card button {
+  margin-top: 10px;
+  padding: 6px 12px;
+  border: none;
+  background: #d60000;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.history-card button:hover {
+  background: #a80000;
+}
+
+/* ================= ADD ================= */
+.add-section {
+  text-align: center;
+}
+
+.add-section input {
+  display: block;
+  margin: 10px auto;
+  padding: 10px;
+  width: 250px;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+}
+
+.add-section button {
+  padding: 10px 15px;
+  background: #d60000;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.add-section button:hover {
+  background: #a80000;
+}
+
+/* ================= LOADING ================= */
+.loading {
+  text-align: center;
+  margin-top: 20px;
+  color: #666;
+  font-style: italic;
+}
+
+/* ================= CARD ADVANCED ================= */
+.card {
+  background: white;
+  border-radius: 16px;
+  padding: 16px;
+  margin: 12px;
+  width: 260px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-8px) scale(1.02);
+}
+
+/* HEADER */
+.card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* BODY */
+.card-body {
+  margin-top: 10px;
+}
+
+.info-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 8px;
+  font-size: 14px;
+}
+
+/* ================= STATUS BADGE ================= */
+.status {
+  padding: 5px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: bold;
+}
+
+/* HIGH */
+.status.high {
+  background: #e6fff2;
+  color: #00a86b;
+}
+
+/* OK */
+.status.ok {
+  background: #e6f0ff;
+  color: #0066ff;
+}
+
+/* WARNING */
+.status.warn {
+  background: #fff4e6;
+  color: #ff8800;
+}
+
+/* LOW */
+.status.low {
+  background: #ffe6e6;
+  color: #cc0000;
+}
+
+.card {
+  animation: fadeIn 0.4s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

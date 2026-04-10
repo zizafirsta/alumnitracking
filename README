@@ -1,0 +1,134 @@
+# 📌 Sistem Pelacakan Alumni (Alumni Tracker)
+
+## 📖 Deskripsi Sistem
+
+Sistem Pelacakan Alumni adalah aplikasi berbasis web yang digunakan untuk mencari dan mengidentifikasi alumni berdasarkan nama. Sistem ini menggunakan pendekatan **query-driven search**, **disambiguation (scoring)**, dan **cross-validation** untuk meningkatkan akurasi pencarian.
+
+Selain itu, sistem juga melakukan simulasi verifikasi data menggunakan PDDIKTI untuk memastikan validitas hasil.
+
+---
+
+## 🎯 Tujuan
+
+* Mengidentifikasi alumni berdasarkan nama
+* Menampilkan informasi alumni secara akurat
+* Meningkatkan akurasi dengan disambiguation dan cross-validation
+* Menyimpan riwayat pencarian
+* Mengelola data alumni
+
+---
+
+## 🧠 Alur Sistem (Sesuai Use Case & Pseudocode)
+
+1. User memasukkan nama alumni
+2. Sistem membentuk **profile**
+3. Sistem menghasilkan **query pencarian**
+4. Sistem mencari kandidat dari dataset
+5. Sistem melakukan:
+
+   * Disambiguation (scoring)
+   * Cross-validation
+   * Verifikasi PDDIKTI (simulasi)
+6. Sistem menentukan status:
+
+   * Highly Verified
+   * Identified
+   * Need Verification
+   * Not Found
+7. Hasil ditampilkan dan disimpan ke history
+
+---
+
+## ⚙️ Fitur Sistem
+
+* 🔍 Tracking Alumni
+* 📊 Disambiguation & Scoring
+* 🔁 Cross Validation
+* 🏫 Verifikasi PDDIKTI (Simulasi)
+* 🕓 History Tracking
+* ➕ Tambah Alumni
+* 🔄 Track Semua Alumni
+
+---
+
+## 🔗 API Endpoint
+
+| Method | Endpoint   | Deskripsi             |
+| ------ | ---------- | --------------------- |
+| POST   | /track     | Tracking alumni       |
+| GET    | /history   | Mengambil riwayat     |
+| POST   | /verify    | Update status hasil   |
+| GET    | /alumni    | Ambil data alumni     |
+| POST   | /alumni    | Tambah alumni         |
+| GET    | /track-all | Tracking semua alumni |
+
+---
+
+## 🧪 Pengujian Sistem
+
+Pengujian dilakukan berdasarkan aspek kualitas:
+
+* Fungsionalitas
+* Validasi input
+* Akurasi hasil
+* Konsistensi sistem
+
+### 📊 Tabel Pengujian
+
+| No | Fitur            | Skenario             | Input                 | Output yang Diharapkan           | Hasil      |
+| -- | ---------------- | -------------------- | --------------------- | -------------------------------- | ---------- |
+| 1  | Tracking         | Input valid          | "Rizky"               | Data alumni muncul dengan status | ✅ Berhasil |
+| 2  | Tracking         | Data tidak ditemukan | "Ziza"                | Status "Not Found"               | ✅ Berhasil |
+| 3  | Tracking         | Input kosong         | ""                    | Muncul alert validasi            | ✅ Berhasil |
+| 4  | Disambiguation   | Data cocok           | Nama & afiliasi cocok | Score tinggi                     | ✅ Berhasil |
+| 5  | Cross Validation | Multi source         | source ≥ 2            | Validasi meningkat               | ✅ Berhasil |
+| 6  | PDDIKTI          | Data valid           | UMM                   | Verified = true                  | ✅ Berhasil |
+| 7  | PDDIKTI          | Data tidak valid     | random                | Verified = false                 | ✅ Berhasil |
+| 8  | History          | Simpan data          | tracking              | Masuk history.json               | ✅ Berhasil |
+| 9  | History          | Load data            | -                     | Data tampil di UI                | ✅ Berhasil |
+| 10 | Verify           | Update status        | klik verify           | Status berubah                   | ✅ Berhasil |
+| 11 | Alumni           | Tambah data valid    | input lengkap         | Data tersimpan                   | ✅ Berhasil |
+| 12 | Alumni           | Input tidak valid    | kosong                | Error validasi                   | ✅ Berhasil |
+| 13 | Track All        | Semua alumni         | klik tombol           | Semua diproses                   | ✅ Berhasil |
+| 14 | UI               | Render hasil         | hasil tracking        | Data tampil dalam card           | ✅ Berhasil |
+
+---
+
+## 🚀 Cara Menjalankan Sistem
+
+### 1. Install dependency
+
+```bash
+npm install
+```
+
+### 2. Jalankan backend
+
+```bash
+node backend/server.js
+```
+
+### 3. Jalankan frontend
+
+Buka file:
+
+```
+frontend/index.html
+```
+
+---
+
+## 🖥️ Teknologi yang Digunakan
+
+* Node.js
+* Express.js
+* HTML, CSS, JavaScript
+* JSON 
+
+---
+
+## 📌 Kesimpulan
+
+Sistem ini berhasil mengimplementasikan pelacakan alumni dengan pendekatan query dan disambiguation. Penggunaan scoring dan cross-validation meningkatkan akurasi hasil, serta fitur history memungkinkan penyimpanan data pencarian secara efisien.
+
+---

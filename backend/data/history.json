@@ -1,0 +1,907 @@
+[
+  {
+    "input": "camelia",
+    "results": [
+      {
+        "name": "M. Rizky",
+        "role": "Research Assistant",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "Google Scholar",
+          "ResearchGate"
+        ],
+        "score": 25,
+        "pddikti_verified": false,
+        "status": "Not Relevant"
+      },
+      {
+        "name": "Ziza",
+        "role": "Student Researcher",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2027,
+        "source": [
+          "Google Scholar"
+        ],
+        "score": 30,
+        "pddikti_verified": false,
+        "status": "Not Relevant"
+      }
+    ],
+    "date": "2026-04-10T18:29:40.707Z"
+  },
+  {
+    "input": "camelia",
+    "results": [
+      {
+        "name": "M. Rizky",
+        "role": "Research Assistant",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "Google Scholar",
+          "ResearchGate"
+        ],
+        "score": 25,
+        "pddikti_verified": false,
+        "status": "Not Relevant"
+      },
+      {
+        "name": "Ziza",
+        "role": "Student Researcher",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2027,
+        "source": [
+          "Google Scholar"
+        ],
+        "score": 30,
+        "pddikti_verified": false,
+        "status": "Not Relevant"
+      }
+    ],
+    "date": "2026-04-10T17:05:48.141Z"
+  },
+  {
+    "input": "rizky",
+    "results": [
+      {
+        "name": "Muhammad Rizky",
+        "role": "Software Engineer",
+        "affiliation": "Tokopedia",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2024,
+        "source": [
+          "LinkedIn",
+          "Company Website"
+        ],
+        "score": 95,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "M. Rizky",
+        "role": "Research Assistant",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "Google Scholar",
+          "ResearchGate"
+        ],
+        "score": 115,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Backend Developer",
+        "affiliation": "Gojek",
+        "location": "Jakarta",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 75,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "Ziza Firsta",
+        "role": "UI/UX Designer",
+        "affiliation": "Freelancer",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "Dribbble",
+          "LinkedIn"
+        ],
+        "score": 55,
+        "pddikti_verified": false,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Ziza",
+        "role": "Student Researcher",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2027,
+        "source": [
+          "Google Scholar"
+        ],
+        "score": 65,
+        "pddikti_verified": false,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Budi Santoso",
+        "role": "Mobile Developer",
+        "affiliation": "Traveloka",
+        "location": "Bandung",
+        "field": "Informatika",
+        "activity_year": 2022,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 20,
+        "pddikti_verified": false,
+        "status": "Not Relevant"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Open Source Contributor",
+        "affiliation": "GitHub",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "GitHub"
+        ],
+        "score": 85,
+        "pddikti_verified": false,
+        "status": "Identified"
+      }
+    ],
+    "date": "2026-04-10T17:05:08.641Z"
+  },
+  {
+    "input": "rizky",
+    "results": [
+      {
+        "name": "Muhammad Rizky",
+        "role": "Software Engineer",
+        "affiliation": "Tokopedia",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2024,
+        "source": [
+          "LinkedIn",
+          "Company Website"
+        ],
+        "score": 95,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "M. Rizky",
+        "role": "Research Assistant",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "Google Scholar",
+          "ResearchGate"
+        ],
+        "score": 115,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Backend Developer",
+        "affiliation": "Gojek",
+        "location": "Jakarta",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 75,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "Ziza Firsta",
+        "role": "UI/UX Designer",
+        "affiliation": "Freelancer",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "Dribbble",
+          "LinkedIn"
+        ],
+        "score": 55,
+        "pddikti_verified": false,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Ziza",
+        "role": "Student Researcher",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2027,
+        "source": [
+          "Google Scholar"
+        ],
+        "score": 65,
+        "pddikti_verified": false,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Budi Santoso",
+        "role": "Mobile Developer",
+        "affiliation": "Traveloka",
+        "location": "Bandung",
+        "field": "Informatika",
+        "activity_year": 2022,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 20,
+        "pddikti_verified": false,
+        "status": "Not Relevant"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Open Source Contributor",
+        "affiliation": "GitHub",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "GitHub"
+        ],
+        "score": 85,
+        "pddikti_verified": false,
+        "status": "Identified"
+      }
+    ],
+    "date": "2026-04-10T16:45:47.381Z"
+  },
+  {
+    "input": "rizky",
+    "results": [
+      {
+        "name": "Muhammad Rizky",
+        "role": "Software Engineer",
+        "affiliation": "Tokopedia",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2024,
+        "source": [
+          "LinkedIn",
+          "Company Website"
+        ],
+        "score": 95,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "M. Rizky",
+        "role": "Research Assistant",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "Google Scholar",
+          "ResearchGate"
+        ],
+        "score": 115,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Backend Developer",
+        "affiliation": "Gojek",
+        "location": "Jakarta",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 75,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "Ziza Firsta",
+        "role": "UI/UX Designer",
+        "affiliation": "Freelancer",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "Dribbble",
+          "LinkedIn"
+        ],
+        "score": 55,
+        "pddikti_verified": false,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Ziza",
+        "role": "Student Researcher",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2027,
+        "source": [
+          "Google Scholar"
+        ],
+        "score": 65,
+        "pddikti_verified": false,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Budi Santoso",
+        "role": "Mobile Developer",
+        "affiliation": "Traveloka",
+        "location": "Bandung",
+        "field": "Informatika",
+        "activity_year": 2022,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 20,
+        "pddikti_verified": false,
+        "status": "Not Relevant"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Open Source Contributor",
+        "affiliation": "GitHub",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "GitHub"
+        ],
+        "score": 85,
+        "pddikti_verified": false,
+        "status": "Identified"
+      }
+    ],
+    "date": "2026-04-10T14:31:47.746Z"
+  },
+  {
+    "input": "rizky",
+    "results": [
+      {
+        "name": "Muhammad Rizky",
+        "role": "Software Engineer",
+        "affiliation": "Tokopedia",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2024,
+        "source": [
+          "LinkedIn",
+          "Company Website"
+        ],
+        "score": 95,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "M. Rizky",
+        "role": "Research Assistant",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "Google Scholar",
+          "ResearchGate"
+        ],
+        "score": 115,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Backend Developer",
+        "affiliation": "Gojek",
+        "location": "Jakarta",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 75,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "Ziza Firsta",
+        "role": "UI/UX Designer",
+        "affiliation": "Freelancer",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "Dribbble",
+          "LinkedIn"
+        ],
+        "score": 55,
+        "pddikti_verified": false,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Ziza",
+        "role": "Student Researcher",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2027,
+        "source": [
+          "Google Scholar"
+        ],
+        "score": 65,
+        "pddikti_verified": false,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Budi Santoso",
+        "role": "Mobile Developer",
+        "affiliation": "Traveloka",
+        "location": "Bandung",
+        "field": "Informatika",
+        "activity_year": 2022,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 20,
+        "pddikti_verified": false,
+        "status": "Not Relevant"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Open Source Contributor",
+        "affiliation": "GitHub",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "GitHub"
+        ],
+        "score": 85,
+        "pddikti_verified": false,
+        "status": "Identified"
+      }
+    ],
+    "date": "2026-04-10T14:31:27.032Z"
+  },
+  {
+    "input": "rizky",
+    "results": [
+      {
+        "name": "Muhammad Rizky",
+        "role": "Software Engineer",
+        "affiliation": "Tokopedia",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2024,
+        "source": [
+          "LinkedIn",
+          "Company Website"
+        ],
+        "score": 95,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "M. Rizky",
+        "role": "Research Assistant",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "Google Scholar",
+          "ResearchGate"
+        ],
+        "score": 115,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Backend Developer",
+        "affiliation": "Gojek",
+        "location": "Jakarta",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 75,
+        "pddikti_verified": false,
+        "status": "Identified"
+      },
+      {
+        "name": "Ziza Firsta",
+        "role": "UI/UX Designer",
+        "affiliation": "Freelancer",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "Dribbble",
+          "LinkedIn"
+        ],
+        "score": 55,
+        "pddikti_verified": false,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Ziza",
+        "role": "Student Researcher",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2027,
+        "source": [
+          "Google Scholar"
+        ],
+        "score": 65,
+        "pddikti_verified": false,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Budi Santoso",
+        "role": "Mobile Developer",
+        "affiliation": "Traveloka",
+        "location": "Bandung",
+        "field": "Informatika",
+        "activity_year": 2022,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 20,
+        "pddikti_verified": false,
+        "status": "Not Relevant"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Open Source Contributor",
+        "affiliation": "GitHub",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "GitHub"
+        ],
+        "score": 85,
+        "pddikti_verified": false,
+        "status": "Identified"
+      }
+    ],
+    "date": "2026-04-10T14:02:07.802Z"
+  },
+  {
+    "input": "rizky",
+    "results": [
+      {
+        "name": "Muhammad Rizky",
+        "role": "Software Engineer",
+        "affiliation": "Tokopedia",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2024,
+        "source": [
+          "LinkedIn",
+          "Company Website"
+        ],
+        "score": 90,
+        "status": "Identified"
+      },
+      {
+        "name": "M. Rizky",
+        "role": "Research Assistant",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "Google Scholar",
+          "ResearchGate"
+        ],
+        "score": 110,
+        "status": "Identified"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Backend Developer",
+        "affiliation": "Gojek",
+        "location": "Jakarta",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 70,
+        "status": "Identified"
+      },
+      {
+        "name": "Ziza Firsta",
+        "role": "UI/UX Designer",
+        "affiliation": "Freelancer",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "Dribbble",
+          "LinkedIn"
+        ],
+        "score": 50,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Ziza",
+        "role": "Student Researcher",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2027,
+        "source": [
+          "Google Scholar"
+        ],
+        "score": 60,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Budi Santoso",
+        "role": "Mobile Developer",
+        "affiliation": "Traveloka",
+        "location": "Bandung",
+        "field": "Informatika",
+        "activity_year": 2022,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 15,
+        "status": "Not Relevant"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Open Source Contributor",
+        "affiliation": "GitHub",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "GitHub"
+        ],
+        "score": 80,
+        "status": "Identified"
+      }
+    ],
+    "date": "2026-04-10T05:14:14.731Z"
+  },
+  {
+    "input": "rizky",
+    "results": [
+      {
+        "name": "Muhammad Rizky",
+        "role": "Software Engineer",
+        "affiliation": "Tokopedia",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2024,
+        "source": [
+          "LinkedIn",
+          "Company Website"
+        ],
+        "score": 90,
+        "status": "Identified"
+      },
+      {
+        "name": "M. Rizky",
+        "role": "Research Assistant",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "Google Scholar",
+          "ResearchGate"
+        ],
+        "score": 110,
+        "status": "Identified"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Backend Developer",
+        "affiliation": "Gojek",
+        "location": "Jakarta",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 70,
+        "status": "Identified"
+      },
+      {
+        "name": "Ziza Firsta",
+        "role": "UI/UX Designer",
+        "affiliation": "Freelancer",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "Dribbble",
+          "LinkedIn"
+        ],
+        "score": 50,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Ziza",
+        "role": "Student Researcher",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2027,
+        "source": [
+          "Google Scholar"
+        ],
+        "score": 60,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Budi Santoso",
+        "role": "Mobile Developer",
+        "affiliation": "Traveloka",
+        "location": "Bandung",
+        "field": "Informatika",
+        "activity_year": 2022,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 15,
+        "status": "Not Relevant"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Open Source Contributor",
+        "affiliation": "GitHub",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "GitHub"
+        ],
+        "score": 80,
+        "status": "Identified"
+      }
+    ],
+    "date": "2026-04-10T05:13:51.481Z"
+  },
+  {
+    "input": "rizky",
+    "results": [
+      {
+        "name": "Muhammad Rizky",
+        "role": "Software Engineer",
+        "affiliation": "Tokopedia",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2024,
+        "source": [
+          "LinkedIn",
+          "Company Website"
+        ],
+        "score": 90,
+        "status": "Identified"
+      },
+      {
+        "name": "M. Rizky",
+        "role": "Research Assistant",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "Google Scholar",
+          "ResearchGate"
+        ],
+        "score": 110,
+        "status": "Identified"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Backend Developer",
+        "affiliation": "Gojek",
+        "location": "Jakarta",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 70,
+        "status": "Identified"
+      },
+      {
+        "name": "Ziza Firsta",
+        "role": "UI/UX Designer",
+        "affiliation": "Freelancer",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2025,
+        "source": [
+          "Dribbble",
+          "LinkedIn"
+        ],
+        "score": 50,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Ziza",
+        "role": "Student Researcher",
+        "affiliation": "Universitas Muhammadiyah Malang",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2027,
+        "source": [
+          "Google Scholar"
+        ],
+        "score": 60,
+        "status": "Need Verification"
+      },
+      {
+        "name": "Budi Santoso",
+        "role": "Mobile Developer",
+        "affiliation": "Traveloka",
+        "location": "Bandung",
+        "field": "Informatika",
+        "activity_year": 2022,
+        "source": [
+          "LinkedIn"
+        ],
+        "score": 15,
+        "status": "Not Relevant"
+      },
+      {
+        "name": "Muhammad Rizky",
+        "role": "Open Source Contributor",
+        "affiliation": "GitHub",
+        "location": "Malang",
+        "field": "Informatika",
+        "activity_year": 2023,
+        "source": [
+          "GitHub"
+        ],
+        "score": 80,
+        "status": "Identified"
+      }
+    ],
+    "date": "2026-04-10T05:11:25.242Z"
+  }
+]

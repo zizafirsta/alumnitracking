@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Sistem Pelacakan Alumni</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="header">
+    <h2>Universitas Muhammadiyah Malang</h2>
+    <p>Sistem Pelacakan Alumni</p>
+  </header>
+
+  <!-- NAVIGATION -->
+  <div class="tabs">
+    <button type="button" onclick="showTab('track')">Tracking</button>
+    <button type="button" onclick="showTab('history')">History</button>
+    <button type="button" onclick="showTab('add')">Tambah Alumni</button>
+  </div>
+
+ <!-- ================= TRACK ================= -->
+<section id="trackTab" class="tab active">
+  <div class="hero">
+    <h1>Lacak Alumni</h1>
+
+    <div class="search-box">
+      <input 
+        type="text" 
+        id="nameInput" 
+        placeholder="Masukkan nama alumni..." 
+      />
+
+      <button class="btn-primary" onclick="track()">
+        Lacak
+      </button>
+
+      <button class="btn-secondary" onclick="trackAll()">
+        Track Semua
+      </button>
+    </div>
+  </div>
+
+  <div id="result" class="result">
+    <!-- hasil tracking -->
+  </div>
+</section>
+  
+
+  <!-- ================= HISTORY ================= -->
+  <section id="historyTab" class="tab">
+    <div class="history-section">
+      <h2>Riwayat Pelacakan</h2>
+      <button type="button" onclick="loadHistory()">Load History</button>
+      <div id="history"></div>
+    </div>
+  </section>
+
+  <!-- ================= ADD ================= -->
+  <section id="addTab" class="tab">
+    <div class="add-section">
+      <h2>Tambah Alumni</h2>
+
+      <input id="alumniName" placeholder="Nama">
+      <input id="alumniDept" placeholder="Prodi">
+      <input id="alumniYear" placeholder="Tahun">
+      <input id="alumniCity" placeholder="Kota">
+
+      <button type="button" onclick="addAlumni()">Tambah</button>
+    </div>
+  </section>
+
+  <!-- ================= SCRIPT ================= -->
+  <script src="script.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Muhammad Rizky",
+    "role": "Software Engineer",
+    "affiliation": "Tokopedia",
+    "location": "Malang",
+    "field": "Informatika",
+    "activity_year": 2024,
+    "source": ["LinkedIn", "Company Website"]
+  },
+  {
+    "name": "M. Rizky",
+    "role": "Research Assistant",
+    "affiliation": "Universitas Muhammadiyah Malang",
+    "location": "Malang",
+    "field": "Informatika",
+    "activity_year": 2023,
+    "source": ["Google Scholar", "ResearchGate"]
+  },
+  {
+    "name": "Rizky Pratama",
+    "role": "Data Analyst",
+    "affiliation": "Startup XYZ",
+    "location": "Jakarta",
+    "field": "Data Science",
+    "activity_year": 2024,
+    "source": ["LinkedIn"]
+  },
+  {
+    "name": "Muhammad Rizky",
+    "role": "Backend Developer",
+    "affiliation": "Gojek",
+    "location": "Jakarta",
+    "field": "Informatika",
+    "activity_year": 2025,
+    "source": ["LinkedIn"]
+  },
+  {
+    "name": "Ziza Firsta",
+    "role": "UI/UX Designer",
+    "affiliation": "Freelancer",
+    "location": "Malang",
+    "field": "Informatika",
+    "activity_year": 2025,
+    "source": ["Dribbble", "LinkedIn"]
+  },
+  {
+    "name": "Ziza",
+    "role": "Student Researcher",
+    "affiliation": "Universitas Muhammadiyah Malang",
+    "location": "Malang",
+    "field": "Informatika",
+    "activity_year": 2027,
+    "source": ["Google Scholar"]
+  },
+  {
+    "name": "Ahmad Fauzi",
+    "role": "Network Engineer",
+    "affiliation": "Telkom Indonesia",
+    "location": "Surabaya",
+    "field": "Teknik Informatika",
+    "activity_year": 2023,
+    "source": ["LinkedIn"]
+  },
+  {
+    "name": "Dewi Lestari",
+    "role": "Machine Learning Engineer",
+    "affiliation": "Shopee",
+    "location": "Jakarta",
+    "field": "Data Science",
+    "activity_year": 2024,
+    "source": ["LinkedIn", "Kaggle"]
+  },
+  {
+    "name": "Budi Santoso",
+    "role": "Mobile Developer",
+    "affiliation": "Traveloka",
+    "location": "Bandung",
+    "field": "Informatika",
+    "activity_year": 2022,
+    "source": ["LinkedIn"]
+  },
+  {
+    "name": "Muhammad Rizky",
+    "role": "Open Source Contributor",
+    "affiliation": "GitHub",
+    "location": "Malang",
+    "field": "Informatika",
+    "activity_year": 2023,
+    "source": ["GitHub"]
+  }
+]
